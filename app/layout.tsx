@@ -13,8 +13,8 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "AgentsBlitz — Stop wasting money on AWS",
-  description: "AI agents that monitor your AWS account 24/7, detect waste, and tell you exactly how to save money.",
+  title: "AgentsBlitz — AI agents built for AWS",
+  description: "A fleet of specialized AI agents for AWS. Deploy architectures, chat with your infrastructure, monitor in real time — supervised or autonomous, on demand.",
 };
 
 export default function RootLayout({
